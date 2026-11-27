@@ -1,14 +1,15 @@
 {
-  "versionCode": 2003,
-  "versionName": "1.0.2",
-  "url": "https://weifantastic.github.io/second-brain/second-brain-v1.0.2-arm64.apk",
-  "url32": "https://weifantastic.github.io/second-brain/second-brain-v1.0.2-arm32.apk",
-  "size": 29763645,
-  "publishedAt": "2026-11-01",
+  "versionCode": 2004,
+  "versionName": "1.0.3",
+  "url": "https://weifantastic.github.io/second-brain/second-brain-v1.0.3-arm64.apk",
+  "url32": "https://weifantastic.github.io/second-brain/second-brain-v1.0.3-arm32.apk",
+  "size": 29764057,
+  "publishedAt": "2026-11-27",
   "minAndroid": "8.0",
   "notes": [
-    "「检查更新」修好了：以前连的是公司内网地址，外面的人点它永远失败，现在改走公网",
-    "下载页也搬到公网了，发给朋友能正常打开",
-    "功能上和 1.0.1 完全一样，已经装过 1.0.1 的可以不用重装"
+    "AI 问答可以保存历史了：能新建多段对话、随时切回去看，历史只留档不会带进下次提问",
+    "设置里加了腾讯云 TokenHub 一键填地址，想开大模型问答时照着说明填 Key 就行",
+    "生日当天零点会自动弹一条提醒，不用再单独打开开关",
+    "已经装过旧版的话，直接覆盖安装不会丢数据"
   ]
 }
